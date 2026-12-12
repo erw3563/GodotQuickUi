@@ -38,7 +38,7 @@ func _play_phase() -> void:
 	if binding == null:
 		finished = true
 		return
-	play_clip(binding.animation, binding.reverse)
+	request(binding)
 
 func follow_effect(world_position: Vector2, velocity: Vector2, delta: float) -> void:
 	global_position = world_position
